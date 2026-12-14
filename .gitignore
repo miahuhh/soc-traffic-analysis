@@ -1,0 +1,5 @@
+*.csv
+!results/*.csv
+*.pcap*
+__pycache__/
+results/clustering/
